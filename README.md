@@ -1,9 +1,9 @@
 <table>
 <tr>
-<td width="350" valign="middle">
+<td width="380" valign="middle">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sketch-dark.jpg">
-  <img src="assets/sketch-light.jpg" width="330" alt="Pencil sketch of Kavsik YVS">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-dark.jpg">
+  <img src="assets/portrait-light.jpg" width="360" alt="Pencil sketch of Kavsik YVS">
 </picture>
 </td>
 <td valign="middle">
