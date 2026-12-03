@@ -11,7 +11,6 @@
 <h1>KAVSIK YVS</h1>
 
 <p><b>Data &amp; AI Engineer</b></p>
-
 <p><i>I’m committed to my craft.</i></p>
 
 <p>You can visit my portfolio at: <a href="https://kavsikyvs.com">kavsikyvs.com</a></p>
